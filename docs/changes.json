@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-02T02:13:37+00:00",
+  "generated_at": "2026-12-03T07:06:37+00:00",
   "changes": [
+    {
+      "detected_at": "2026-12-03T07:06:36+00:00",
+      "competitor": "Notion",
+      "page": "Pricing",
+      "url": "https://www.notion.com/pricing",
+      "category": "positioning",
+      "importance": "low",
+      "summary": "Minor copy change (2 lines added, 2 removed).",
+      "details": [
+        "+ Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.",
+        "+ Used for work where Notion picks the model, like Notion Agent on Auto.",
+        "- Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill."
+      ],
+      "source": "rules",
+      "lines_added": 2,
+      "lines_removed": 2,
+      "alerted": false
+    },
     {
       "detected_at": "2026-12-02T02:13:36+00:00",
       "competitor": "Notion",
@@ -428,27 +446,27 @@
   "status": {
     "linear/pricing": {
       "url": "https://linear.app/pricing",
-      "checked_at": "2026-12-02T02:13:34+00:00",
+      "checked_at": "2026-12-03T07:06:35+00:00",
       "ok": true
     },
     "linear/changelog": {
       "url": "https://linear.app/changelog",
-      "checked_at": "2026-12-02T02:13:34+00:00",
+      "checked_at": "2026-12-03T07:06:35+00:00",
       "ok": true
     },
     "notion/pricing": {
       "url": "https://www.notion.com/pricing",
-      "checked_at": "2026-12-02T02:13:35+00:00",
+      "checked_at": "2026-12-03T07:06:36+00:00",
       "ok": true
     },
     "vercel/pricing": {
       "url": "https://vercel.com/pricing",
-      "checked_at": "2026-12-02T02:13:36+00:00",
+      "checked_at": "2026-12-03T07:06:36+00:00",
       "ok": true
     },
     "supabase/pricing": {
       "url": "https://supabase.com/pricing",
-      "checked_at": "2026-12-02T02:13:36+00:00",
+      "checked_at": "2026-12-03T07:06:37+00:00",
       "ok": true
     }
   }

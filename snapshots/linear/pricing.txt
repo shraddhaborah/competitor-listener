@@ -132,7 +132,7 @@ Included
 Cloud coding agent
 **
 Included
-Loops
+Automations
 **
 Included
 Code Intelligence
