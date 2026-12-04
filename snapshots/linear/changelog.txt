@@ -18,6 +18,40 @@ From the team
 From the community
 Press
 Search…
+December 3, 2026
+Linear Documents
+We’re introducing
+Linear Documents
+, a simple way for your whole company to write and share knowledge directly in the context of your plans, projects, and agents, so teams can directly turn ideas into shipped features.
+Keep documentation alongside your projects, make it easy for anyone to write and collaborate, and use agents and automations to keep it current.
+Product context stays with the work.
+Write proposals, specs, and technical decisions alongside your projects. Organize supporting research into nested pages, and work with Linear Agent or your own agent through MCP.
+Give company knowledge a home.
+Bring handbooks, company wikis, and onboarding guides together on Workspace Home so everyone knows where to find them.
+Easy to write, easy to share.
+Create research summaries, briefs, and launch plans, without a complex setup. Start privately, then invite people to view, comment, or edit.
+Keep documents up to date.
+Set up automations to update plans, specs, and summaries as work changes.
+To migrate existing docs, connect your current documentation tool via MCP and ask Linear Agent to help.
+Automation dry runs
+⁠
+Automations (formerly Loops) let Linear Agent handle routine work across Linear, Slack, and other apps. Now you can check an automation’s behavior and refine its instructions before making real changes or posting publicly.
+We’ve also added more ways to start automations and review their work:
+Slack triggers and access:
+Start automations from emoji reactions or activity in private channels, and let the agent read and post messages in approved private channels.
+Run history summaries:
+See an overview of all the changes made and messages sent in each run.
+Events from other apps:
+Use webhooks to start automations from activity outside Linear.
+Customer and document updates:
+Run automations when a customer is updated or a document’s content changes.
+Learn more in the
+Help Center
+.
+Team-scoped MCP access
+⁠
+You can now limit Linear’s MCP connection to specific teams, giving AI tools access to only the team data they need.
+Choose teams when authorizing a connection, or allow access to all teams you can access. Team restrictions apply to both reading and making changes; workspace-level data remains available.
 November 12, 2026
 Bring your own key (BYOK)
 You can now bring your own key to Linear’s cloud coding agent and use your existing provider credits and negotiated rates.
@@ -1397,147 +1431,6 @@ Ctrl
 Shift
 1–9
 shortcuts for opening team home pages
-July 30, 2026
-Coding sessions on mobile
-Elapsed
-Remaining time unknown
-0.25
-×
-0.5
-×
-0.75
-×
-1
-×
-1.25
-×
-1.5
-×
-1.75
-×
-2
-×
-Your coding session doesn’t have to stop when you leave your desk. Use the Linear mobile app to review code changes, comment on specific lines, and iterate with Linear Agent.
-Open any diff and switch to the Changes tab to inspect the code. When you spot something to change, tap the relevant line to add it to your message to steer the coding session in the direction you want.
-We’ve also added section under My Issues → Assigned for your delegated issues. It shows the status of each coding session, and gives you a quick way back into active work.
-Download the Linear mobile app for
-iOS
-and
-Android
-.
-Guided Reviews are now generally available
-⁠
-Guided Reviews
-break diffs into focused sections with explainers on what changed and why. As part of general availability, they are now generated for larger pull requests, with a bigger context window and better latency.
-Guided Reviews are available on Business and Enterprise plans at no additional cost.
-Support for GitHub teams in reviews
-⁠
-You can now assign reviews to GitHub teams. Review requests assigned to your GitHub teams appear in a dedicated section of the Reviews inbox. Learn more in the
-docs
-.
-Signed commits for coding sessions
-⁠
-Coding sessions now support signed commits. Add your SSH or GPG key in
-Settings
-to enable signing.
-Workspace admins can also require users to upload a signing key before using coding sessions.
-GitHub Copilot for Linear
-⁠
-GitHub Copilot users can assign issues directly to Copilot’s cloud agent from Linear. Copilot uses the issue context to work in its own development environment, open draft pull requests, and update the issue as it makes progress.
-Choose model and agent settings, set the base and working branches, then steer ongoing work through comments in Linear. To get started, install
-GitHub Copilot for Linear
-, or read the
-GitHub announcement
-for more details.
-Fixes
-Agents
-Queued agent messages now display readable text in previews instead of raw markup
-API
-Fixed issue SLA sort to order by the displayed SLA bucket (Breached / High / Medium / Low / Achieved / Failed) instead of raw
-slaBreachesAt
-, so mobile lists no longer show repeated SLA sections
-Comments
-Inline images no longer appear too large in iOS comments
-Diffs
-Pull request reviews no longer unexpectedly open an inline comment draft when the revision changes
-Diffs
-Dismissed issue suggestions no longer reappear on pull requests
-GitHub
-Pull request events now update issue statuses when a Git automation branch pattern contains unsupported regex syntax
-Inbox
-Fixed new project and initiative update notifications appearing as separate inbox entries for the same parent
-Integrations
-GitHub Enterprise Server setup no longer gets stuck on “Verifying installation” after the Linear app is created
-Integrations
-Prevented Slack Asks from responding to unmentioned thread messages after creating an Ask
-IOS
-File, image, and video attachments in document comments now open when tapped, and attachment cards have better contrast in the comments drawer
-Issues
-Issue boards now show an error instead of an empty state when too many issues match
-Reviews
-Structural diffs no longer mark entire reformatted statements as changed when only part of the statement changed
-Reviews
-Resolving a review thread that no longer exists in GitHub now shows a clear message instead of a generic error
-Search
-Searching for a GitHub URL now finds issues that reference the pull request
-Slack
-Fixed Slack review request notifications sometimes showing the wrong person as the requester
-Slack
-Fixed pasting a project milestone link into Slack now previewing that milestone instead of another milestone from the same project
-Teams
-Fixed internal custom view and dashboard links in Team Home displaying generic labels or icons
-Triage
-“Copy as prompt” no longer moves issues out of triage
-Improvements
-Diffs
-Diffs linked as
-Related
-no longer change the status of the issue
-Diffs
-AI can now generate a Linear issue from a pull request or suggest an existing issue to link
-Diffs
-Inline feedback can now be sent to the Linear Agent, added to a review, or posted to the diff
-Diffs
-New agent sessions can now be started from any pull request using the Agent panel
-Diffs
-TypeScript and JavaScript regular expressions can now be tested directly from the file where they’re introduced
-Diffs
-Pull requests now show the number of meaningful changes, excluding tests and documentation
-Diffs
-Improved Slack notifications for a pull request removed from the merge queue to include the reason it was removed
-Editor
-Updated the keyboard shortcut cheat sheet to show
-Cmd/CtrlEnter
-for toggling checklist items
-Importers
-It is now possible to import issues into a sub-team if it doesn’t inherit statuses from its parent team
-Issues
-You can now restore an archived or deleted issue from the iOS app
-Loops
-Improved the “Authenticated email intake” trusted source by renaming it to “Email intake” and explaining when an email is treated as trusted
-Loops
-Added ability for Loops to send user notification
-Zendesk
-Improved the Zendesk integration to allow connection using an agent role instead of an end-user role
-MCP server
-Added Zapier to the built-in MCP connector directory
-Keyboard shortcuts
-Editor
-Toggle a checklist item with
-Cmd/CtrlEnter
-when the cursor is inside it. Hold
-Shift
-to also toggle nested items
-Search
-Escape now clears the search input while keeping the current results, then dismisses search when the input is empty
-Triage
-Triage keyboard shortcuts now follow the order of the actions:
-1
-accepts,
-2
-declines,
-3
-marks as duplicate
 Older updates
 Product
 Intake
