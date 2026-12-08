@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-07T07:59:29+00:00",
+  "generated_at": "2026-12-08T01:55:40+00:00",
   "changes": [
+    {
+      "detected_at": "2026-12-08T01:55:39+00:00",
+      "competitor": "Notion",
+      "page": "Pricing",
+      "url": "https://www.notion.com/pricing",
+      "category": "positioning",
+      "importance": "low",
+      "summary": "Minor copy change (4 lines added, 6 removed).",
+      "details": [
+        "+ Plus",
+        "+ Enterprise",
+        "- Plus*"
+      ],
+      "source": "rules",
+      "lines_added": 4,
+      "lines_removed": 6,
+      "alerted": false
+    },
     {
       "detected_at": "2026-12-04T07:51:37+00:00",
       "competitor": "Vercel",
@@ -481,27 +499,27 @@
   "status": {
     "linear/pricing": {
       "url": "https://linear.app/pricing",
-      "checked_at": "2026-12-07T07:59:27+00:00",
+      "checked_at": "2026-12-08T01:55:37+00:00",
       "ok": true
     },
     "linear/changelog": {
       "url": "https://linear.app/changelog",
-      "checked_at": "2026-12-07T07:59:27+00:00",
+      "checked_at": "2026-12-08T01:55:38+00:00",
       "ok": true
     },
     "notion/pricing": {
       "url": "https://www.notion.com/pricing",
-      "checked_at": "2026-12-07T07:59:28+00:00",
+      "checked_at": "2026-12-08T01:55:38+00:00",
       "ok": true
     },
     "vercel/pricing": {
       "url": "https://vercel.com/pricing",
-      "checked_at": "2026-12-07T07:59:28+00:00",
+      "checked_at": "2026-12-08T01:55:39+00:00",
       "ok": true
     },
     "supabase/pricing": {
       "url": "https://supabase.com/pricing",
-      "checked_at": "2026-12-07T07:59:28+00:00",
+      "checked_at": "2026-12-08T01:55:39+00:00",
       "ok": true
     }
   }
