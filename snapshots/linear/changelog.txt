@@ -1432,28 +1432,26 @@ Shift
 1–9
 shortcuts for opening team home pages
 Older updates
-Product
-Intake
-Plan
-AI
-Build
-Pricing
-Security
-Features
-Asks
-Agents
-Cloud Coding Agent
-Customer Requests
-Insights
-Mobile
+Core product
+Signals
+Documents
+Workbench
+Linear Code
+Agent platform
 Reviews
+Insights
+Features
+Linear Asks
+Mobile
+Security
 Integrations
+Pricing
 Changelog
 Company
 About
 Customers
 Careers
-Now
+Blog
 Method
 Quality
 Brand
@@ -1463,10 +1461,9 @@ Download
 Documentation
 Docs
 Developers
+Status
 Enterprise
 Startups
-Status
-Legal
 Connect
 Contact us
 Community

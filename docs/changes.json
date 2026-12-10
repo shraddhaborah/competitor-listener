@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-09T20:47:50+00:00",
+  "generated_at": "2026-12-10T14:23:35+00:00",
   "changes": [
+    {
+      "detected_at": "2026-12-10T14:23:34+00:00",
+      "competitor": "Linear",
+      "page": "Changelog",
+      "url": "https://linear.app/changelog",
+      "category": "positioning",
+      "importance": "low",
+      "summary": "Minor copy change (8 lines added, 11 removed).",
+      "details": [
+        "+ Core product",
+        "+ Signals",
+        "- Product"
+      ],
+      "source": "rules",
+      "lines_added": 8,
+      "lines_removed": 11,
+      "alerted": false
+    },
+    {
+      "detected_at": "2026-12-10T14:23:33+00:00",
+      "competitor": "Linear",
+      "page": "Pricing",
+      "url": "https://linear.app/pricing",
+      "category": "positioning",
+      "importance": "low",
+      "summary": "Minor copy change (21 lines added, 17 removed).",
+      "details": [
+        "+ Documents",
+        "+ Code",
+        "- Diffs"
+      ],
+      "source": "rules",
+      "lines_added": 21,
+      "lines_removed": 17,
+      "alerted": false
+    },
     {
       "detected_at": "2026-12-08T18:14:14+00:00",
       "competitor": "Notion",
@@ -517,27 +553,27 @@
   "status": {
     "linear/pricing": {
       "url": "https://linear.app/pricing",
-      "checked_at": "2026-12-09T20:47:46+00:00",
+      "checked_at": "2026-12-10T14:23:33+00:00",
       "ok": true
     },
     "linear/changelog": {
       "url": "https://linear.app/changelog",
-      "checked_at": "2026-12-09T20:47:47+00:00",
+      "checked_at": "2026-12-10T14:23:33+00:00",
       "ok": true
     },
     "notion/pricing": {
       "url": "https://www.notion.com/pricing",
-      "checked_at": "2026-12-09T20:47:47+00:00",
+      "checked_at": "2026-12-10T14:23:34+00:00",
       "ok": true
     },
     "vercel/pricing": {
       "url": "https://vercel.com/pricing",
-      "checked_at": "2026-12-09T20:47:49+00:00",
+      "checked_at": "2026-12-10T14:23:34+00:00",
       "ok": true
     },
     "supabase/pricing": {
       "url": "https://supabase.com/pricing",
-      "checked_at": "2026-12-09T20:47:49+00:00",
+      "checked_at": "2026-12-10T14:23:35+00:00",
       "ok": true
     }
   }

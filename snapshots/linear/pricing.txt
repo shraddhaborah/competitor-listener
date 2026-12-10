@@ -1,4 +1,3 @@
-Pricing – Linear
 Skip to content →
 Product
 Resources
@@ -85,6 +84,8 @@ Unlimited
 Core
 Issues, projects, cycles, initiatives
 Included
+Documents
+Included
 Customer requests
 Included
 API and webhook access
@@ -100,11 +101,6 @@ Included
 Pulse
 Included
 Issue sync
-Included
-Diffs
-Included
-Guided reviews
-Not included
 Included
 Issue SLAs
 Not included
@@ -122,6 +118,27 @@ Unlimited
 Sub-initiatives
 Not included
 Included
+Code
+Workbench
+Included
+Cloud coding agent
+Usage-based
+BYOK
+Usage-based
+Code intelligence
+Not included
+Included
+Reviews
+Full pricing details
+→
+Review queue
+Included
+Guided reviews
+Not included
+Included
+Review agent
+Not included
+Usage-based
 AI and agent workflows
 Agent platform
 Included
@@ -129,15 +146,8 @@ MCP access
 Included
 Linear Agent
 Included
-Cloud coding agent
-**
-Included
 Automations
-**
-Included
-Code Intelligence
-Not included
-Included
+Usage-based
 Triage Intelligence
 Not included
 Included
@@ -239,35 +249,31 @@ Get started
 or
 contact sales
 Contact sales
-** Requires AI credits
-View docs
 Built for the future. Available today.
 Get started
 Contact sales
 Open app
 Download
-Product
-Intake
-Plan
-AI
-Build
-Pricing
-Security
-Features
-Asks
-Agents
-Cloud Coding Agent
-Customer Requests
-Insights
-Mobile
+Core product
+Signals
+Documents
+Workbench
+Linear Code
+Agent platform
 Reviews
+Insights
+Features
+Linear Asks
+Mobile
+Security
 Integrations
+Pricing
 Changelog
 Company
 About
 Customers
 Careers
-Now
+Blog
 Method
 Quality
 Brand
@@ -277,10 +283,9 @@ Download
 Documentation
 Docs
 Developers
+Status
 Enterprise
 Startups
-Status
-Legal
 Connect
 Contact us
 Community
@@ -298,3 +303,4 @@ Terms
 Other Policies
 DPA
 AUP
+Pricing – Linear
