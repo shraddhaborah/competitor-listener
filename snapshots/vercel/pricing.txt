@@ -634,9 +634,7 @@ AI Gateway
 Sandbox
 Workflows
 Connect
-New
 Passport
-New
 eve
 New
 Core Platform
