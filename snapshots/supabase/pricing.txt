@@ -1105,4 +1105,4 @@ Security.txt
 Contact Us
 © Supabase Inc
 —
-Do Not Sell or Share My Personal Information
+Privacy Settings
