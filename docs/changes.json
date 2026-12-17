@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-17T12:56:17+00:00",
+  "generated_at": "2026-12-17T22:00:13+00:00",
   "changes": [
+    {
+      "detected_at": "2026-12-17T22:00:12+00:00",
+      "competitor": "Linear",
+      "page": "Changelog",
+      "url": "https://linear.app/changelog",
+      "category": "feature",
+      "importance": "medium",
+      "summary": "Substantial content change (21 lines added, 114 removed).",
+      "details": [
+        "+ December 17, 2026",
+        "+ The place where your team builds",
+        "- August 13, 2026"
+      ],
+      "source": "rules",
+      "lines_added": 21,
+      "lines_removed": 114,
+      "alerted": true
+    },
     {
       "detected_at": "2026-12-17T05:45:32+00:00",
       "competitor": "Supabase",
@@ -588,27 +606,27 @@
   "status": {
     "linear/pricing": {
       "url": "https://linear.app/pricing",
-      "checked_at": "2026-12-17T12:56:15+00:00",
+      "checked_at": "2026-12-17T22:00:10+00:00",
       "ok": true
     },
     "linear/changelog": {
       "url": "https://linear.app/changelog",
-      "checked_at": "2026-12-17T12:56:15+00:00",
+      "checked_at": "2026-12-17T22:00:11+00:00",
       "ok": true
     },
     "notion/pricing": {
       "url": "https://www.notion.com/pricing",
-      "checked_at": "2026-12-17T12:56:15+00:00",
+      "checked_at": "2026-12-17T22:00:12+00:00",
       "ok": true
     },
     "vercel/pricing": {
       "url": "https://vercel.com/pricing",
-      "checked_at": "2026-12-17T12:56:16+00:00",
+      "checked_at": "2026-12-17T22:00:12+00:00",
       "ok": true
     },
     "supabase/pricing": {
       "url": "https://supabase.com/pricing",
-      "checked_at": "2026-12-17T12:56:16+00:00",
+      "checked_at": "2026-12-17T22:00:13+00:00",
       "ok": true
     }
   }
