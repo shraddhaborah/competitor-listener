@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-17T22:00:13+00:00",
+  "generated_at": "2026-12-18T05:13:08+00:00",
   "changes": [
+    {
+      "detected_at": "2026-12-18T05:13:07+00:00",
+      "competitor": "Vercel",
+      "page": "Pricing",
+      "url": "https://vercel.com/pricing",
+      "category": "positioning",
+      "importance": "low",
+      "summary": "Minor copy change (1 lines added, 1 removed).",
+      "details": [
+        "+ Two-Factor Authentication (2FA)",
+        "- Multi-Factor Authentication (MFA)"
+      ],
+      "source": "rules",
+      "lines_added": 1,
+      "lines_removed": 1,
+      "alerted": false
+    },
     {
       "detected_at": "2026-12-17T22:00:12+00:00",
       "competitor": "Linear",
@@ -606,27 +623,27 @@
   "status": {
     "linear/pricing": {
       "url": "https://linear.app/pricing",
-      "checked_at": "2026-12-17T22:00:10+00:00",
+      "checked_at": "2026-12-18T05:13:05+00:00",
       "ok": true
     },
     "linear/changelog": {
       "url": "https://linear.app/changelog",
-      "checked_at": "2026-12-17T22:00:11+00:00",
+      "checked_at": "2026-12-18T05:13:06+00:00",
       "ok": true
     },
     "notion/pricing": {
       "url": "https://www.notion.com/pricing",
-      "checked_at": "2026-12-17T22:00:12+00:00",
+      "checked_at": "2026-12-18T05:13:06+00:00",
       "ok": true
     },
     "vercel/pricing": {
       "url": "https://vercel.com/pricing",
-      "checked_at": "2026-12-17T22:00:12+00:00",
+      "checked_at": "2026-12-18T05:13:07+00:00",
       "ok": true
     },
     "supabase/pricing": {
       "url": "https://supabase.com/pricing",
-      "checked_at": "2026-12-17T22:00:13+00:00",
+      "checked_at": "2026-12-18T05:13:07+00:00",
       "ok": true
     }
   }
