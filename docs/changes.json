@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-18T12:36:39+00:00",
+  "generated_at": "2026-12-18T21:54:49+00:00",
   "changes": [
+    {
+      "detected_at": "2026-12-18T21:54:49+00:00",
+      "competitor": "Vercel",
+      "page": "Pricing",
+      "url": "https://vercel.com/pricing",
+      "category": "pricing",
+      "importance": "high",
+      "summary": "Pricing-related text changed (66 lines added, 7 removed).",
+      "details": [
+        "+ Holiday Bundle",
+        "+ Pro",
+        "- Popular"
+      ],
+      "source": "rules",
+      "lines_added": 66,
+      "lines_removed": 7,
+      "alerted": true
+    },
     {
       "detected_at": "2026-12-18T05:13:07+00:00",
       "competitor": "Vercel",
@@ -623,27 +641,27 @@
   "status": {
     "linear/pricing": {
       "url": "https://linear.app/pricing",
-      "checked_at": "2026-12-18T12:36:37+00:00",
+      "checked_at": "2026-12-18T21:54:46+00:00",
       "ok": true
     },
     "linear/changelog": {
       "url": "https://linear.app/changelog",
-      "checked_at": "2026-12-18T12:36:37+00:00",
+      "checked_at": "2026-12-18T21:54:47+00:00",
       "ok": true
     },
     "notion/pricing": {
       "url": "https://www.notion.com/pricing",
-      "checked_at": "2026-12-18T12:36:38+00:00",
+      "checked_at": "2026-12-18T21:54:47+00:00",
       "ok": true
     },
     "vercel/pricing": {
       "url": "https://vercel.com/pricing",
-      "checked_at": "2026-12-18T12:36:38+00:00",
+      "checked_at": "2026-12-18T21:54:48+00:00",
       "ok": true
     },
     "supabase/pricing": {
       "url": "https://supabase.com/pricing",
-      "checked_at": "2026-12-18T12:36:38+00:00",
+      "checked_at": "2026-12-18T21:54:49+00:00",
       "ok": true
     }
   }

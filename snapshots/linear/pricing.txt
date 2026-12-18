@@ -129,15 +129,12 @@ Code intelligence
 Not included
 Included
 Reviews
-Full pricing details
-→
 Review queue
 Included
 Guided reviews
 Not included
 Included
 Review agent
-Not included
 Usage-based
 AI and agent workflows
 Agent platform
