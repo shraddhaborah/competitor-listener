@@ -1,3 +1,4 @@
+Pricing – Linear
 Skip to content →
 Product
 Resources
@@ -127,7 +128,7 @@ BYOK
 Usage-based
 Code intelligence
 Not included
-Included
+Usage-based
 Reviews
 Review queue
 Included
@@ -300,4 +301,3 @@ Terms
 Other Policies
 DPA
 AUP
-Pricing – Linear
