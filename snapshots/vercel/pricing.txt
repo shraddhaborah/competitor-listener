@@ -704,6 +704,7 @@ New
 Fluid Compute
 Content Delivery
 Vercel Blob
+Global Config
 Observability
 Security
 Platform Security
