@@ -121,6 +121,7 @@ Not included
 Included
 Code
 Workbench
+Beta
 Included
 Cloud coding agent
 Usage-based
@@ -136,6 +137,7 @@ Guided reviews
 Not included
 Included
 Review agent
+Beta
 Usage-based
 AI and agent workflows
 Agent platform
