@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-24T13:45:18+00:00",
+  "generated_at": "2026-12-24T22:48:59+00:00",
   "changes": [
+    {
+      "detected_at": "2026-12-24T22:48:59+00:00",
+      "competitor": "Vercel",
+      "page": "Pricing",
+      "url": "https://vercel.com/pricing",
+      "category": "pricing",
+      "importance": "high",
+      "summary": "Pricing-related text changed (10 lines added, 3 removed).",
+      "details": [
+        "+ Use featured open models on Token Pass for $",
+        "+ /team/month. Double your allowance and remove the 5-hour usage limit with Token Pass Plus for $",
+        "- Use featured open models for $"
+      ],
+      "source": "rules",
+      "lines_added": 10,
+      "lines_removed": 3,
+      "alerted": true
+    },
     {
       "detected_at": "2026-12-23T22:52:25+00:00",
       "competitor": "Vercel",
@@ -676,27 +694,27 @@
   "status": {
     "linear/pricing": {
       "url": "https://linear.app/pricing",
-      "checked_at": "2026-12-24T13:45:16+00:00",
+      "checked_at": "2026-12-24T22:48:57+00:00",
       "ok": true
     },
     "linear/changelog": {
       "url": "https://linear.app/changelog",
-      "checked_at": "2026-12-24T13:45:16+00:00",
+      "checked_at": "2026-12-24T22:48:57+00:00",
       "ok": true
     },
     "notion/pricing": {
       "url": "https://www.notion.com/pricing",
-      "checked_at": "2026-12-24T13:45:17+00:00",
+      "checked_at": "2026-12-24T22:48:58+00:00",
       "ok": true
     },
     "vercel/pricing": {
       "url": "https://vercel.com/pricing",
-      "checked_at": "2026-12-24T13:45:17+00:00",
+      "checked_at": "2026-12-24T22:48:58+00:00",
       "ok": true
     },
     "supabase/pricing": {
       "url": "https://supabase.com/pricing",
-      "checked_at": "2026-12-24T13:45:18+00:00",
+      "checked_at": "2026-12-24T22:48:59+00:00",
       "ok": true
     }
   }
