@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:54:01+00:00",
+  "generated_at": "2026-12-25T13:38:33+00:00",
   "changes": [
     {
       "detected_at": "2026-12-24T22:48:59+00:00",
@@ -694,27 +694,27 @@
   "status": {
     "linear/pricing": {
       "url": "https://linear.app/pricing",
-      "checked_at": "2026-12-25T05:53:59+00:00",
+      "checked_at": "2026-12-25T13:38:31+00:00",
       "ok": true
     },
     "linear/changelog": {
       "url": "https://linear.app/changelog",
-      "checked_at": "2026-12-25T05:54:00+00:00",
+      "checked_at": "2026-12-25T13:38:32+00:00",
       "ok": true
     },
     "notion/pricing": {
       "url": "https://www.notion.com/pricing",
-      "checked_at": "2026-12-25T05:54:00+00:00",
+      "checked_at": "2026-12-25T13:38:32+00:00",
       "ok": true
     },
     "vercel/pricing": {
       "url": "https://vercel.com/pricing",
-      "checked_at": "2026-12-25T05:54:00+00:00",
+      "checked_at": "2026-12-25T13:38:32+00:00",
       "ok": true
     },
     "supabase/pricing": {
       "url": "https://supabase.com/pricing",
-      "checked_at": "2026-12-25T05:54:01+00:00",
+      "checked_at": "2026-12-25T13:38:33+00:00",
       "ok": true
     }
   }
